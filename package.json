@@ -1,0 +1,9 @@
+{
+  "name": "hpl-mega-auction",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:backend": "node backend/src/index.js",
+    "dev:frontend": "npm run dev --workspace=frontend"
+  }
+}
